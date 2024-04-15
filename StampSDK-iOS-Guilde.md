@@ -4,7 +4,7 @@
 
 # SDK 설치
 
-StampFramework 는 Swift Package Manager 를 지원합니다.
+StampSDK 는 Swift Package Manager 를 지원합니다.
 
 - Project > Package Dependencies 탭 이동
 - 버튼 클릭 후 'https://github.com/adbcsdk/stamp-ios-spm.git' 주소 입력
@@ -29,10 +29,9 @@ ATT(App Tracking Transparency) 앱 추적 투명성 프레임워크를 사용하
 앱 실행 시 아래의 코드를 1회 호출하여 SDK 를 초기화합니다.
 
 <pre>@ Params
-- Context context
 - String mKey (발급받은 mKey)
 - String mcKey (발급받은 mcKey)
-- String userId (매체에서 가입한 사용자의 ID)</pre>
+- String userID (매체에서 가입한 사용자의 ID)</pre>
 
 <pre>import StampSDK
 
