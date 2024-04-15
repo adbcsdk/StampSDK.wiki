@@ -41,8 +41,10 @@ private lazy var stampSDK = StampSDK(delegate: self)
 
 stampSDK.initialize(mkey: "mkey", mckey: "mckey", userID: "userID")
 
-func StampSDKInitializeDidEnd(result: Bool, message: String) {
-    // 초기화 결과와 메세지
+extension ViewController: StampSDKDelegate {
+    func StampSDKInitializeDidEnd(result: Bool, message: String) {
+        // 초기화 결과와 메세지
+    }
 }
 </pre>
 
