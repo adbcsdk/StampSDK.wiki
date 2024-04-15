@@ -18,7 +18,7 @@ ATT(App Tracking Transparency) 앱 추적 투명성 프레임워크를 사용하
 Http 방식의 광고랜딩 지원을 위해 ATS 처리를 추가합니다.
 <pre>&lt;key&gt;NSAppTransportSecurity&lt;/key&gt;
 &lt;dict&gt;
-   &lt;key&gt; NSAllowsArbitraryLoads&lt;/key&gt;
+   &lt;key&gt;NSAllowsArbitraryLoads&lt;/key&gt;
    &lt;/true&gt;
 &lt;/dict&gt;</pre>
 
