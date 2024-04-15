@@ -1,3 +1,7 @@
+# 지원 환경
+- Gradle Plugin 4.1.3 이상
+- minSdkVersion 23 이상
+
 # build.gradle 설정
 
 build.gradle 파일에 아래의 내용을 추가합니다.
