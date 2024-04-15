@@ -34,7 +34,7 @@ build.gradle 파일에 아래의 내용을 추가합니다.
 - String mcKey (발급받은 mcKey)
 - String userId (매체에서 가입한 사용자의 ID)</pre>
 
-<pre>StampSDK.init(context);</pre>
+<pre>StampSDK.init(context, "mKey", "mcKey", "userID");</pre>
 
 ### Stamp 실행
 
