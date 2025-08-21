@@ -1,3 +1,7 @@
+# 최신버전
+- 1.0.7
+- Target sdk version 35 지원
+
 # 지원 환경
 - Gradle Plugin 4.1.3 이상
 - minSdkVersion 23 이상
